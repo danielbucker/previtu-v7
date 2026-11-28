@@ -1,5 +1,7 @@
 # PreviTU v7
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24629113.svg)](https://doi.org/10.5281/zenodo.24629113)
+
 Frozen models that estimate the probability of a positive urine culture from routine urinalysis, developed at Hospital das Clínicas, Universidade Federal de Minas Gerais (HC-UFMG), Brazil.
 
 > **Research use only.** Not for clinical use without local recalibration and local threshold derivation. No patient data are included in this repository.
@@ -57,7 +59,7 @@ Version 6 (doi:10.5281/zenodo.24538117) stored the flora term "increased" as mis
 
 ## Citation
 
-See `CITATION.cff`. A DOI is minted by Zenodo for each GitHub release.
+Bücker DH (2026) PreviTU v7: frozen urine culture prediction models (with and without Gram stain), HC-UFMG. Version 7.0.0. Zenodo. https://doi.org/10.5281/zenodo.24629113 (see also `CITATION.cff`).
 
 ## License
 

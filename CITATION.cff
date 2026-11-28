@@ -4,6 +4,7 @@ title: "PreviTU v7: frozen urine culture prediction models (with and without Gra
 version: 7.0.0
 date-released: 2026-11-28
 license: MIT
+doi: 10.5281/zenodo.24629113
 authors:
   - family-names: "Bücker"
     given-names: "Daniel H."
