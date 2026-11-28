@@ -53,6 +53,10 @@ df = pd.DataFrame([{...}])                 # one row per request, columns as abo
 model.classify(df)                         # probability and below_threshold flag
 ```
 
+## Analysis code
+
+The `analysis/` folder contains the notebooks that produced the results of the article (without outputs), the aggregate results and a synthetic data generator; see `analysis/README.md`.
+
 ## What changed from version 6
 
 Version 6 (doi:10.5281/zenodo.24538117) stored the flora term "increased" as missing. Version 7 maps it to 3 and was retrained on harmonized database v2.2.2.
