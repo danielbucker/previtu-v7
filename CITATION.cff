@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+title: "PreviTU v7: frozen urine culture prediction models (with and without Gram stain), HC-UFMG"
+version: 7.0.0
+date-released: 2026-11-28
+license: MIT
+authors:
+  - family-names: "Bücker"
+    given-names: "Daniel H."
+    affiliation: "Universidade Federal de Minas Gerais"
+repository-code: "https://github.com/danielbucker/previtu-v7"
+keywords:
+  - urinary tract infection
+  - urine culture
+  - urinalysis
+  - prediction model
+  - machine learning

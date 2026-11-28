@@ -1,0 +1,14 @@
+{
+  "title": "PreviTU v7: frozen urine culture prediction models (with and without Gram stain), HC-UFMG",
+  "version": "7.0.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Bücker, Daniel H.", "affiliation": "Universidade Federal de Minas Gerais"}
+  ],
+  "description": "<p>Frozen histogram-based gradient boosting models (scikit-learn 1.7.2) that estimate the probability of a positive urine culture from routine urinalysis (pH, specific gravity, dipstick glucose, blood, leukocyte esterase and nitrite, sediment leukocytes and erythrocytes, and semi-quantitative bacterial flora), age, sex and care setting. A second model adds four qualitative Gram stain findings. Trained on 131,945 urine culture requests from Hospital das Clínicas, Universidade Federal de Minas Gerais (Brazil), 2011–2022 (harmonized database v2.2.2), and temporally validated in 9,425 requests from new patients in 2023–2024 (AUROC 0.886 without Gram; 0.924 with Gram).</p><p>The package contains the two serialized models (SHA-256 929a4655…423b without Gram; fdd5ad72…c2e8 with Gram), their model cards with the input contract and thresholds (high-sensitivity thresholds 5.43% and 4.56%), minimal inference code, a synthetic example and smoke tests. Version 7 corrects the mapping of the flora term 'increased', which was stored as missing in version 6.</p><p>Not for clinical use without local recalibration and local threshold derivation. No patient data are included.</p>",
+  "keywords": ["urinary tract infection", "urine culture", "urinalysis", "prediction model", "machine learning", "TRIPOD+AI"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24538117", "relation": "isNewVersionOf", "scheme": "doi"}
+  ]
+}

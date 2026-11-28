@@ -1,0 +1,79 @@
+{
+  "versao": "V7_HGB_SEM_GRAM_BASE_HARM_V2.2.2",
+  "via": "sem_gram",
+  "algoritmo": "HistGradientBoostingClassifier",
+  "gerado_em_utc": "2026-11-28T08:13:07.016825+00:00",
+  "sklearn_version": "1.7.2",
+  "base_harmonizada": {
+    "versao": "2.2.2",
+    "n_final": 148585,
+    "arquivo": "base_harmonizada_v2.2.2_INDIVIDUAL_nao_compartilhar.parquet",
+    "sha256": "d5b762fd2d6eb54f401dd15fc68b63a81beb0ec2f8700dfd16d1eec32e0e4f75",
+    "conjunto": {
+      "desenvolvimento": 131945,
+      "teste_temporal": 9425,
+      "teste_excluido_paciente_ja_visto": 7215
+    },
+    "sha256_base_bruta": "c074d0384aae840b7efaacd7329a801f7c1307784e227042df5fabe3699d63fe"
+  },
+  "coorte_desenvolvimento": {
+    "periodo": "2011-2022",
+    "n_pedidos": 131945
+  },
+  "coorte_teste_temporal": {
+    "periodo": "2023-2024 (pacientes novos)",
+    "n_pedidos": 9425
+  },
+  "variaveis_numericas": [
+    "Idade_anos",
+    "UROT__GRAVID",
+    "UROT__GRAVID_DESVIO_QUAD",
+    "UROT__PH",
+    "UROT__GLIC",
+    "UROT__SEDHEM",
+    "UROT__SEDLEU",
+    "UROT__ESTERASE",
+    "UROT__FLORA",
+    "UROT__HEMOGL"
+  ],
+  "variaveis_categoricas": [
+    "Sexo",
+    "Origem",
+    "UROT__NITRIT"
+  ],
+  "contrato_entrada": {
+    "Idade_anos": "anos (0–110)",
+    "UROT__GRAVID": "densidade 1,000–1,060",
+    "UROT__GRAVID_DESVIO_QUAD": "derivada: (densidade − 1,015)²",
+    "UROT__PH": "pH 4,0–9,5",
+    "UROT__GLIC": "glicose na fita: 0; 0,5 (traços); 1; 2; 3; 4",
+    "UROT__SEDHEM": "hemácias por campo 400× (0–100; numerosas = 100; 'a-b' = ponto médio)",
+    "UROT__SEDLEU": "leucócitos por campo 400× (0–100; numerosos = 100; 'a-b' = ponto médio)",
+    "UROT__ESTERASE": "esterase na fita: 0; 0,5; 1; 2; 3; 4",
+    "UROT__FLORA": "flora: 0 ausente; 1 escassa; 2 moderada; 3 aumentada",
+    "UROT__HEMOGL": "hemoglobina na fita: 0; 0,5; 1; 2; 3; 4",
+    "Sexo": "F ou M",
+    "Origem": "AMB (ambulatório e outras), PA (pronto-atendimento) ou INT (internação)",
+    "UROT__NITRIT": "NEGATIVO ou POSITIVO"
+  },
+  "hiperparametros": {
+    "learning_rate": 0.04,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 60,
+    "max_iter": 250,
+    "random_state": 42
+  },
+  "limiares": {
+    "youden": 0.202825234410334,
+    "sensibilidade_95": 0.0542712404671292
+  },
+  "desempenho_2023_2024": {
+    "auroc": 0.8856483583712781,
+    "pr_auc": 0.7985431648536071,
+    "brier": 0.09246600036662946,
+    "auroc_caderno_01": 0.8856483583712781
+  },
+  "hashes": {
+    "modelo_sha256": "929a465597059d732ba1c1abd45297c0753e7404d83911ad6de6cf48b453423b"
+  }
+}
